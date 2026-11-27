@@ -1,6 +1,26 @@
 // Source: https://sites.google.com/view/cwlim/activity/lab-seminar
 window.LAB_SEMINARS = [
   {
+    "title": "Titans: Learning to Memorize at Test Time",
+    "presenter": "김정래",
+    "date": "2026-11-27",
+    "type": "paper",
+    "url": "assets/seminar/14ATTOTesHtu6YpmhzrMXsiUe26exnpwH.pdf",
+    "format": "pdf",
+    "sourceUrl": "https://drive.google.com/file/d/14ATTOTesHtu6YpmhzrMXsiUe26exnpwH/view?usp=sharing",
+    "topics": []
+  },
+  {
+    "title": "VelocityNet: Real-Time Crowd Anomaly Detection via Person-Specific Velocity Analysis",
+    "presenter": "김채현",
+    "date": "2026-11-27",
+    "type": "paper",
+    "url": "assets/seminar/1Io4Rhy6kRMBIyGPuBx2OQX7P1T4jo4EE.pdf",
+    "format": "pdf",
+    "sourceUrl": "https://drive.google.com/file/d/1Io4Rhy6kRMBIyGPuBx2OQX7P1T4jo4EE/view?usp=sharing",
+    "topics": []
+  },
+  {
     "title": "Denoising Diffusion Probabilistic Models",
     "presenter": "신희승",
     "date": "2026-11-20",
