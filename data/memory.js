@@ -1,6 +1,16 @@
 // Year-only dates have no confirmed month/day.
 window.LAB_MEMORY = [
   {
+    "date": "2026",
+    "category": "conference",
+    "en": "2026 BMVC Conference",
+    "ko": "2026 BMVC 학회",
+    "image": "assets/img/memory/2026_BMVC.png",
+    "images": [
+      "assets/img/memory/2026_BMVC.png"
+    ]
+  },
+  {
     "date": "2026-10-28",
     "category": "conference",
     "en": "2026 DCASE in Boston",
