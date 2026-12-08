@@ -1,7 +1,8 @@
 // Year-only dates have no confirmed month/day.
 window.LAB_MEMORY = [
   {
-    "date": "2026",
+    "date": "2026-11-23",
+    "endDate": "2026-11-26",
     "category": "conference",
     "en": "2026 BMVC Conference",
     "ko": "2026 BMVC 학회",
