@@ -927,13 +927,6 @@ window.LAB_CONTENT = {
       "area": "Deep learning · Machine learning"
     },
     {
-      "name": "조성호",
-      "email": "aaffdd5588@naver.com",
-      "image": "assets/img/member/조성호.jpg",
-      "role": "Undergraduate",
-      "area": "Computer vision"
-    },
-    {
       "name": "황수환",
       "email": "hwangsuhwan0109@gmail.com",
       "image": "assets/img/member/황수환.jpg",
