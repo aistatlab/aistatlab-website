@@ -859,7 +859,7 @@ window.LAB_CONTENT = {
     {
       "name": "이현경",
       "email": "lgusrud3912@naver.com",
-      "image": "assets/img/member/이현경.jpg",
+      "image": "assets/img/member/이현경.png",
       "role": "PhD",
       "area": "Computer vision · Anomaly detection"
     },
