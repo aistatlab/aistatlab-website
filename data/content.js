@@ -977,8 +977,8 @@ window.LAB_CONTENT = {
     },
     {
       "date": "2026",
-      "en": "Third place in BraTS 2026, Task 2",
-      "ko": "BraTS 2026 Task 2 부문 3등",
+      "en": "Second place in BraTS 2026, Task 3",
+      "ko": "BraTS 2026 Task 3 부문 2등",
       "url": "https://sites.google.com/view/cwlim"
     },
     {
