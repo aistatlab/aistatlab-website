@@ -1,6 +1,19 @@
 // Year-only dates have no confirmed month/day.
 window.LAB_MEMORY = [
   {
+    "date": "2026-12-22",
+    "endDate": "2026-12-23",
+    "category": "conference",
+    "en": "2026 Winter Meeting of the Korean Statistical Society",
+    "ko": "2026 동계 한국통계학회",
+    "image": "assets/img/memory/2026통계학회_동계_김민준.png",
+    "images": [
+      "assets/img/memory/2026통계학회_동계_김민준.png",
+      "assets/img/memory/2026통계학회_동계_김정래.jpg",
+      "assets/img/memory/2026통계학회_동계_신희승.jpg"
+    ]
+  },
+  {
     "date": "2026-11-23",
     "endDate": "2026-11-26",
     "category": "conference",
