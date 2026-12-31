@@ -4,6 +4,17 @@ window.LAB_CONTENT = {
   "publications": [
     {
       "year": 2026,
+      "authors": "Kim, H. J., and Lim, C.",
+      "title": "Deep learning for domain-generalized anomalous machine sound detection: A review",
+      "venue": "Communications for Statistical Applications and Methods, 33(6), 877–902",
+      "type": "Journal",
+      "url": "https://doi.org/10.29220/CSAM.2026.33.6.877",
+      "tags": [
+        "Audio & Language AI"
+      ]
+    },
+    {
+      "year": 2026,
       "authors": "Kim, J., Jung, H., Park, Y., and Lim, C.",
       "title": "QAM-DETR: Quality-Aware Mamba DETR for Audio Moment Retrieval from Long Audio",
       "venue": "Proceedings of the DCASE 2026 Workshop",
